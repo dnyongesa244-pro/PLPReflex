@@ -3,6 +3,7 @@
 React + Vite progressive web app for Reflex, a delivery management platform for small-scale retailers.
 
 **Backend API:** [github.com/dnyongesa244-pro/PLPReflex-Backend](https://github.com/dnyongesa244-pro/PLPReflex-Backend)
+**Live deom : ** https://plp-reflex-fontend.onrender.com
 
 ## Features
 - **Retailers** create deliveries and get a QR code for each one
