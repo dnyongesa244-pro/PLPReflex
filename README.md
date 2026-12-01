@@ -1,6 +1,15 @@
 # Reflex Frontend
 
-React + Vite progressive web app for Reflex delivery management.
+React + Vite progressive web app for Reflex, a delivery management platform for small-scale retailers.
+
+**Live demo:** [your-app.vercel.app](https://your-app.vercel.app)
+**Backend API:** [github.com/dnyongesa244-pro/PLPReflex-Backend](https://github.com/dnyongesa244-pro/PLPReflex-Backend)
+
+## Features
+- **Retailers** create deliveries and get a QR code for each one
+- **Dispatchers** assign deliveries to riders
+- **Riders** update status (Picked Up, Delivered) and confirm delivery with the QR code
+- Real-time updates via Socket.IO
 
 ## Setup
 
